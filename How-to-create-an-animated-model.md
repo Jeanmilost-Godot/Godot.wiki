@@ -1,6 +1,13 @@
 # Create the model
 
-Several tools can be used to create a model, here [Makehuman](http://www.makehumancommunity.org/) will be used.
+Several tools can be used to create a model, here [Makehuman](http://www.makehumancommunity.org/) will be used, as it is free and easy to use.
 
-Configure and create your model, once created, open the Pose/Animate tab and add the Game Engine skeleton.
-![image](https://github.com/Jeanmilost/Godot/assets/22838173/653b6398-1fd5-48b1-b10c-4f5e50a1cbf8)
+Create and personalize your model, once finished, make sure that the **_Game Engine_** skeleton is selected under the **_Pose/Animate_** tab.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/5c199a54-462d-49c6-9e95-17f5bee46410)
+
+
+Export the model in _**Filmbox (.fbx)**_ format, make sure **_Feet on ground_** and **_Binary FBX_** are selected in options. Other options may be let as default.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/49b1d57d-d496-4894-a7d6-0283282ee8ae)
+
