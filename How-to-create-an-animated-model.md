@@ -26,3 +26,10 @@ You can adjust the animation parameters in the right panel.
 Once the animation is ready, export it by clicking the _**Download**_ button on the right panel. Select _**FBX Binary (.fbx)**_ as _**Format**_, _**With Skin**_ as _**Skin**_, and let the other parameters by default.
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/c1b53359-e866-4748-b8f6-0f09a7637bac)
+
+Export one model for each animation you want your model to support.
+
+# Combine all animations together
+
+This time [Blender](https://www.blender.org/) will be used.
+
