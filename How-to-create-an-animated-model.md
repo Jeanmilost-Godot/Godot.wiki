@@ -7,7 +7,22 @@ Create and personalize your model, once finished, make sure that the **_Game Eng
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/5c199a54-462d-49c6-9e95-17f5bee46410)
 
 
-Export the model in _**Filmbox (.fbx)**_ format, make sure **_Feet on ground_** and **_Binary FBX_** are selected under _**options**_. Other options may be let as default.
+Export the model in _**Filmbox (.fbx)**_ format, make sure **_Feet on ground_** and **_Binary FBX_** are selected under _**Options**_. Other options may be let as default.
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/49b1d57d-d496-4894-a7d6-0283282ee8ae)
 
+# Animate the model
+
+Open a web browser and go to [Mixamo](https://www.mixamo.com/) library page.
+
+Once logged, click on the _**Upload Character**_ button, and import the Filmbox model file you previously created. You can let all options by default and just follow the wizard instructions.
+
+When your model is visible in the right view, select the animation you want to use in the left tree.
+
+You can adjust the animation parameters in the right panel.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/29b45c9f-2e80-49db-9676-1c048e3b95d3)
+
+Once the animation is ready, export it by clicking the _**Download**_ button on the right panel. Select _**FBX Binary (.fbx)**_ as _**Format**_, _**With Skin**_ as _**Skin**_, and let the other parameters by default.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/c1b53359-e866-4748-b8f6-0f09a7637bac)
