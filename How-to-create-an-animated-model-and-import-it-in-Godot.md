@@ -95,13 +95,11 @@ When ready, click on the _**Export glTF 2.0**_ button on the bottom.
 
 # Import and animate the model in Godot
 
-Import the glTF 2.0 (.glf) model file you just exported in your Godot project. Create a new scene and add a CharacterBody3D as root node. Add a child Node3D, and put your model into.
+Import the glTF 2.0 (.glf) model file you just exported in your Godot project. Create a new scene and add a _CharacterBody3D_ as root node. Add a child _Node3D_, and put your model as a child of this newly added _Node3D_.
 
 Right click on the model you just added to your scene and select the _**Make Local**_ item. This way the internal components of the model will be accessible, although in read-only mode.
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/c7b8e1e4-1b6d-4a0b-a71f-348b5e8f8bae)
-
-Save your scene.
 
 Under the root node, add a new _AnimationTree_ child, and under the _**Tree Root**_ field in the inspector on the right, select _New AnimationNodeStateMachine_.
 
@@ -121,4 +119,45 @@ Now you can add and configure your animations in the tree editor.
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/3221aae7-82de-4a5d-ae4a-6f15d65ec385)
 
-Don't forget to add and configure the model collider, and to rename your nodes to keep a comprehensive scene. Your animated model is ready to be used in your scenes.
+Don't forget to add and configure the model collider, and to rename your nodes to keep a comprehensive scene. Your animated model is now ready to be used in your scenes.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/d79b995e-4935-4a4c-98e1-502f1d3144ae)
+
+# Control the animations from a script
+
+Below is a sample of a script allowing to control the model animation regarding the current user action.
+
+`
+extends CharacterBody3D
+
+# player constants
+const g_WalkingSpeed  = 1.5
+const g_RotationSpeed = 4
+
+###
+# Called every frame at a fixed rate, which allows any processing that requires the physics values
+#@param delta - elapsed time in seconds since the previous call
+##
+func _physics_process(delta):
+	# rotate the player
+	if Input.is_action_pressed("turn_right"):
+		rotation.y -= delta * g_RotationSpeed 
+	elif Input.is_action_pressed("turn_left"):
+		rotation.y += delta * g_RotationSpeed
+
+	# move the player
+	if Input.is_action_pressed("move_forward"):
+		var direction = $Pivot.global_transform.basis.z.normalized()
+
+		velocity.x = direction.x * g_WalkingSpeed
+		velocity.z = direction.z * g_WalkingSpeed
+	else:
+		velocity.x = move_toward(velocity.x, 0.0, g_WalkingSpeed)
+		velocity.z = move_toward(velocity.z, 0.0, g_WalkingSpeed)
+
+	# change the animation state depending on the user action
+	$AnimationTree.set("parameters/conditions/isIdle",    velocity == Vector3.ZERO)
+	$AnimationTree.set("parameters/conditions/isWalking", velocity != Vector3.ZERO)
+	
+	move_and_slide()
+`
