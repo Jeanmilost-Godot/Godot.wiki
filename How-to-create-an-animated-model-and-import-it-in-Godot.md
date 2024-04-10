@@ -95,3 +95,30 @@ When ready, click on the _**Export glTF 2.0**_ button on the bottom.
 
 # Import and animate the model in Godot
 
+Import the glTF 2.0 (.glf) model file you just exported in your Godot project. Create a new scene and add a CharacterBody3D as root node. Add a child Node3D, and put your model into.
+
+Right click on the model you just added to your scene and select the _**Make Local**_ item. This way the internal components of the model will be accessible, although in read-only mode.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/c7b8e1e4-1b6d-4a0b-a71f-348b5e8f8bae)
+
+Save your scene.
+
+Under the root node, add a new _AnimationTree_ child, and under the _**Tree Root**_ field in the inspector on the right, select _New AnimationNodeStateMachine_.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/ae683634-41f7-420f-abf7-fb903abac769)
+
+Under the _**Anim Player**_ field, select the _AnimationPlayer_ visible in the model children.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/9d539fb6-fb73-497a-ba1d-e5ef9bbfe003)
+
+Select the Node3D in the tree on the left, and in the Transform fields of the inspector on the right, correct the model position and rotation, if required.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/41c38dd5-4c64-4709-bd89-8962059c0391)
+
+Now you can add and configure your animations in the tree editor.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/cfb23f15-1293-4ea9-a1c1-6a64f46d5fe7)
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/3221aae7-82de-4a5d-ae4a-6f15d65ec385)
+
+Don't forget to add and configure the model collider, and to rename your nodes to keep a comprehensive scene. Your animated model is ready to be used in your scenes.
