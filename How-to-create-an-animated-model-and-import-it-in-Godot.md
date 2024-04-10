@@ -94,7 +94,7 @@ When ready, click on the _**Export glTF 2.0**_ button on the bottom.
 
 # Import and animate the model in Godot
 
-Import the glTF 2.0 (.glf) model file you just exported in your Godot project. Create a new scene and add a _CharacterBody3D_ as root node. Add a child _Node3D_, and put your model as a child of this newly added _Node3D_.
+Import the glTF 2.0 (.glf) model file you just exported in your [Godot](https://godotengine.org/) project. Create a new scene and add a _CharacterBody3D_ as root node. Add a child _Node3D_, and put your model as a child of this newly added _Node3D_.
 
 Right click on the model you just added to your scene and select the _**Make Local**_ item. This way the internal components of the model will be accessible, although in read-only mode.
 
