@@ -160,3 +160,5 @@ func _physics_process(delta):
 	
 	move_and_slide()
 ```
+
+This script need to be attached to the root _CharacterBody3D_ of the scene containing the animated model to work.
