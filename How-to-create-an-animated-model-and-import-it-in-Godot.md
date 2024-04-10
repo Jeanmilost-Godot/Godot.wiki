@@ -77,3 +77,21 @@ Select the next animation to import, and move it to its correct location in the 
 
 Repeat the process for each animation to combine.
 
+Now select the _**Animation**_ tab on the top, and under the _**End**_ field on the bottom right of the view, set the end frame to the last frame of the last animation.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/d86ced1e-8fe0-448c-b6e2-a4b0bf0cf997)
+
+You can also play the whole animations to check if all are well combined.
+
+Now select the _**File**_ -> _**Export..**_. -> _**glTF 2.0 (.glb/.gltf)**_ item
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/95c0219b-735b-4ed7-9f4b-e9b64c410c35)
+
+Let the options by default and select a model file name.
+
+![image](https://github.com/Jeanmilost/Godot/assets/22838173/bfc7220a-e5a1-48f2-b0db-834da8f35df0)
+
+When ready, click on the _**Export glTF 2.0**_ button on the bottom.
+
+# Import and animate the model in Godot
+
