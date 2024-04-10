@@ -6,7 +6,6 @@ Create and personalize your model. Once finished, make sure that the **_Game Eng
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/5c199a54-462d-49c6-9e95-17f5bee46410)
 
-
 Select _**Filmbox (.fbx)**_ under _**Mesh Format**_, make sure **_Feet on ground_** and **_Binary FBX_** are selected under _**Options**_ on the right. Other options may be let as default. Once ready, click on the _**Export**_ button on the top right.
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/49b1d57d-d496-4894-a7d6-0283282ee8ae)
@@ -109,7 +108,7 @@ Under the _**Anim Player**_ field, select the _AnimationPlayer_ visible in the m
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/9d539fb6-fb73-497a-ba1d-e5ef9bbfe003)
 
-Select the Node3D in the tree on the left, and in the Transform fields of the inspector on the right, correct the model position and rotation, if required.
+Select the _Node3D_ in the tree on the left, and in the _**Transform**_ fields of the inspector on the right, correct the model position and rotation, if required.
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/41c38dd5-4c64-4709-bd89-8962059c0391)
 
@@ -127,7 +126,7 @@ Don't forget to add and configure the model collider, and to rename your nodes t
 
 Below is a sample of a script allowing to control the model animation regarding the current user action.
 
-`
+```
 extends CharacterBody3D
 
 # player constants
@@ -160,4 +159,4 @@ func _physics_process(delta):
 	$AnimationTree.set("parameters/conditions/isWalking", velocity != Vector3.ZERO)
 	
 	move_and_slide()
-`
+```
