@@ -39,8 +39,8 @@
 # Add a sound to the animation
 
 1. Add a new track and select _Audio Playback Track_
-2. Right click in the timeline where the sound you want to play should start, and select _Insert Key_. A new red point should appear
-3. Click on the red point and drop the sound you want to play under the _Stream_ property, in the _Inspector_ on the right. A representation of your audio wave should replace the previously added red point
+2. Right click in the timeline where the sound you want to play should start, and select _Insert Key_. A new yellow point should appear
+3. Click on the yellow point and drop the sound you want to play under the _Stream_ property, in the _Inspector_ on the right. A representation of your audio wave should replace the previously added red point
 
 ![image](https://github.com/Jeanmilost/Godot/assets/22838173/9ab960c6-7cb0-4fed-aab3-503f3627d32d)
 
