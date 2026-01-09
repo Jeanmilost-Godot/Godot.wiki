@@ -64,11 +64,79 @@ Best when you have many objects or messy intersections.
 - Adjust voxel size
 - Apply modifier
 
-## 🔍 Which should be used
+# Join textured objects
+
+## Steps
+- Select all objects you want to merge (_Shift + click_ each object, or Box select with '_B_' key)
+- Make sure the last object selected (the active object, highlighted in lighter orange) has the material setup you prefer
+- Press _Ctrl + J_ to join them into a single object
+
+## Important
+
+This preserves textures because each face keeps its assigned material. The joined object will have multiple material slots - one for each unique material from the original objects.
+
+## What Happens to Materials
+- All materials from the merged objects are added to the combined object's material slots
+- Each face retains its material assignment
+- UV maps are preserved for each mesh section
+- You'll see multiple material slots in the Properties panel under the Material Properties tab
+
+## Common Issues and Solutions
+
+### If textures appear to be lost
+- Check that you're in the correct viewport shading mode (press 'Z' and select "Material Preview" or "Rendered")
+- Verify that all materials are using the same shader type (usually Principled BSDF)
+- Make sure UV maps weren't accidentally cleared
+
+### To clean up duplicate materials
+
+After joining, you might have materials like "Material.001", "Material.002" that are duplicates. You can consolidate these by selecting faces and reassigning them to a single material slot, then removing unused slots.
+
+**Step-by-Step Material Cleanup**
+
+1. Identify Duplicate Materials
+- Select your joined object
+- Go to the Material Properties panel (sphere icon in Properties panel)
+- Look at the material slots - you'll see something like:
+   ```
+   Material
+   Material.001
+   Material.002
+   Wood_Texture
+   Wood_Texture.001
+   ```
+   The .001, .002 suffixes indicate duplicates created during the join.
+2. Enter Edit Mode
+- With your object selected, press Tab to enter Edit Mode
+- Make sure you're in Face Select Mode (press '3' or click the face icon in the header)
+3. Select Faces with Duplicate Material
+- In the Material Properties panel, click on the duplicate material slot (e.g., "Material.001")
+- Click the Select button below the material slots list
+- All faces using that material will now be highlighted/selected
+4. Reassign to the Original Material
+- In the material slots list, click on the original material (e.g., "Material" without the .001)
+- Click the Assign button
+- The selected faces now use the original material instead
+5. Remove the Now-Unused Duplicate Slot
+- Click on the duplicate material slot (e.g., "Material.001") to select it
+- Click the minus (-) button next to the material slots list
+- This removes the unused slot
+6. Repeat for Other Duplicates
+- Repeat steps 3-5 for each duplicate material (Material.002, Wood_Texture.001, etc.)
+7. Verify Your Work
+- Press Tab to return to Object Mode
+- Check that your textures still look correct
+- Press Z and choose "Material Preview" or "Rendered" to see textures
+
+**Quick Tip** Check Before Removing
+Before removing a material slot, make sure no faces are using it. If the Select button highlights faces, you need to reassign them first. If nothing gets selected, the slot is already unused and safe to remove.
+This process consolidates all identical materials into single slots, making your material list cleaner and easier to manage.
+
+# 🔍 Which should be used
 
 <img alt="image" src="https://github.com/user-attachments/assets/ded38134-fbe6-4c97-9810-07204d6056af" />
 
-## ⚠️ Common Mistakes
+# ⚠️ Common Mistakes
 
 - Not applying scale before Boolean
 - Using Fast solver instead of Exact
