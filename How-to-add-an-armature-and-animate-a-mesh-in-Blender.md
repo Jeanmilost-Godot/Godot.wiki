@@ -51,6 +51,7 @@ Blender creates vertex groups automatically.
 - Press _R_ and rotate it
 
 ✔️ The mesh should move with the bone
+
 ❌ If it doesn’t → weight issue (fix later)
 
 # 6️⃣ Start animating (keyframes)
