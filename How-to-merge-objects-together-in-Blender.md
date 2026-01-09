@@ -43,7 +43,7 @@ Best when you have many objects or messy intersections.
 
 ## Steps
 - Select all objects
-- _Ctrl + J _(join temporarily)
+- _Ctrl + J_ (join temporarily)
 - Enter Sculpt Mode
 - Open Remesh panel
 - Set Voxel Size (lower = more detail)
