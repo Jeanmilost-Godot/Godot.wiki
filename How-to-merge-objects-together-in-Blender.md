@@ -1,4 +1,4 @@
-This document was written for Godot 4.0
+This document was written for Blender 4.0.
 
 # Merge object together using a Boolean Union
 
