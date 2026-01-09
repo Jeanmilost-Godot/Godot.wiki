@@ -1,6 +1,6 @@
 This document was written for Blender 4.0.
 
-# Merge object together using a Boolean Union
+# Boolean Union
 
 This method should be used when the objects already intersect cleanly.
 
@@ -37,7 +37,7 @@ This method should be used when the objects already intersect cleanly.
 
 Avoid non-manifold geometry for best results
 
-# Merge object together using a Voxel Remesh (Fast, All-in-One Merge)
+# Voxel Remesh (Fast, All-in-One Merge)
 
 Best when you have many objects or messy intersections.
 
@@ -54,7 +54,7 @@ Best when you have many objects or messy intersections.
 - Perfect for 3D printing, sculpting, or baking
 - Topology is regenerated (not ideal for animation)
 
-# Merge object together using a Remesh Modifier (Non-Sculpt)
+# Remesh Modifier (Non-Sculpt)
 
 ## Steps
 - Select all objects
