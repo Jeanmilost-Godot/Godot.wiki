@@ -84,13 +84,13 @@ This preserves textures because each face keeps its assigned material. The joine
 ## Common Issues and Solutions
 
 ### If textures appear to be lost
-- Check that you're in the correct viewport shading mode (press 'Z' and select "Material Preview" or "Rendered")
+- Check that you're in the correct viewport shading mode (press '_Z_' and select "_Material Preview_" or "_Rendered_")
 - Verify that all materials are using the same shader type (usually Principled BSDF)
 - Make sure UV maps weren't accidentally cleared
 
 ### To clean up duplicate materials
 
-After joining, you might have materials like "Material.001", "Material.002" that are duplicates. You can consolidate these by selecting faces and reassigning them to a single material slot, then removing unused slots.
+After joining, you might have materials like "_Material.001_", "_Material.002_" that are duplicates. You can consolidate these by selecting faces and reassigning them to a single material slot, then removing unused slots.
 
 **Step-by-Step Material Cleanup**
 
@@ -108,25 +108,25 @@ After joining, you might have materials like "Material.001", "Material.002" that
    The .001, .002 suffixes indicate duplicates created during the join.
 2. Enter Edit Mode
 - With your object selected, press Tab to enter Edit Mode
-- Make sure you're in Face Select Mode (press '3' or click the face icon in the header)
+- Make sure you're in Face Select Mode (press '_3_' or click the face icon in the header)
 3. Select Faces with Duplicate Material
-- In the Material Properties panel, click on the duplicate material slot (e.g., "Material.001")
+- In the Material Properties panel, click on the duplicate material slot (e.g., "_Material.001_")
 - Click the Select button below the material slots list
 - All faces using that material will now be highlighted/selected
 4. Reassign to the Original Material
-- In the material slots list, click on the original material (e.g., "Material" without the .001)
+- In the material slots list, click on the original material (e.g., "_Material_" without the _.001_)
 - Click the Assign button
 - The selected faces now use the original material instead
 5. Remove the Now-Unused Duplicate Slot
-- Click on the duplicate material slot (e.g., "Material.001") to select it
-- Click the minus (-) button next to the material slots list
+- Click on the duplicate material slot (e.g., "_Material.001_") to select it
+- Click the minus (_-_) button next to the material slots list
 - This removes the unused slot
 6. Repeat for Other Duplicates
-- Repeat steps 3-5 for each duplicate material (Material.002, Wood_Texture.001, etc.)
+- Repeat steps 3-5 for each duplicate material (_Material.002_, _Wood_Texture.001_, etc.)
 7. Verify Your Work
 - Press Tab to return to Object Mode
 - Check that your textures still look correct
-- Press Z and choose "Material Preview" or "Rendered" to see textures
+- Press Z and choose "_Material Preview_" or "_Rendered_" to see textures
 
 **Quick Tip** Check Before Removing
 Before removing a material slot, make sure no faces are using it. If the Select button highlights faces, you need to reassign them first. If nothing gets selected, the slot is already unused and safe to remove.
